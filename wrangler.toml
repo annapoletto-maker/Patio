@@ -1,0 +1,11 @@
+name = "patio-api"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "patio-db"
+database_id = "COLE_AQUI_O_ID_DO_D1"
+
+[ai]
+binding = "AI"
